@@ -1,0 +1,24 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:kamal_yojana_test;MODE=MySQL;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+
+app:
+  jwt:
+    secret: test-jwt-secret-key-for-kamal-yojana-integration-tests-256bit
+    expiration-ms: 3600000
+  cors:
+    allowed-origins: http://localhost:5173
+  storage:
+    upload-dir: target/test-private-uploads
+    max-file-bytes: 5242880
+  admin:
+    bootstrap-email: admin@kamalyojana.test
+    bootstrap-password: AdminTestPassword123!
+  seed:
+    enabled: true
